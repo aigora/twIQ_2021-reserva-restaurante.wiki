@@ -12,7 +12,7 @@ En el caso de que intente iniciar sesión sin estar registrado previamente, desp
 
 2.Consultar estado del restaurante. La plataforma ofrece la posibilidad de consultar el estado en el que se encuentran las reservas de mesas ese día en el restaurante. No solo podrá ver qué número de mesas se encuentran disponibles y qué número ocupadas, sino que además podrá conocer cuántas de estas se encuentran en terraza, y cuantas en sala.
 
-3.Realizar una reserva. Si es posible la reserva de una mesa, para ello se le requerirá de un nombre y adicionalmente se le preguntará si desea reservar en terraza o en sala. La reserva se almacenará en su base e inmediatamente esa mesa pasará a estar ocupada.
+3.Realizar una reserva. Si es posible la reserva de una mesa, para ello se le requerirá de un nombre y adicionalmente se le preguntará si desea reservar en terraza o en sala. La reserva se almacenará en su base e inmediatamente esa mesa pasará a estar ocupada. Para sala, se asignara un 1, y para terraza, un 2. En el caso de seleccionar sala y no haber ninguna mesa disponible, se le asignará directamente una mesa en terraza, y viceversa.
 
 4.Cancelar una reserva. Si por algún casual no le fuera posible acudir a su cita con nosotros, usted podría cancelar su reserva. Con tan solo introducir su nombre, su reserva desaparecerá de la base de datos. 
 
